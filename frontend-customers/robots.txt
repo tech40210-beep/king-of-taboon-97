@@ -1,0 +1,35 @@
+# robots.txt لموقع ملك الطابون والمعجنات
+# تم التحسين بواسطة SuperThrowFuture - Charismatek
+
+User-agent: *
+Allow: /
+
+# السماح لجميع محركات البحث بالزحف
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# منع الزحف للملفات الإدارية (إن وجدت مستقبلاً)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+
+# السماح بالصور
+User-agent: Googlebot-Image
+Allow: /images/
+
+# خريطة الموقع
+Sitemap: https://tv4.pages.dev/sitemap.xml
+
+# معلومات إضافية
+# المطعم: ملك الطابون والمعجنات
+# الموقع: العيزرية، فلسطين
+# آخر تحديث: 2026-01-01
